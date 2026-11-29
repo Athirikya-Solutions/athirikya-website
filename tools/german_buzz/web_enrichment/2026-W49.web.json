@@ -1,0 +1,67 @@
+{
+  "issueId": "2026-W49",
+  "topics": [
+    {
+      "title": "Nikolaustag – Stiefel vor die Tür",
+      "englishTitle": "St Nicholas Day: Boots Outside the Door",
+      "englishContext": "Sunday, 6 December, is St Nicholas Day. On the evening before, many children clean their boots and leave them outside the door. The next morning, they often find chocolate, nuts, mandarins or small gifts inside. The custom is connected with St Nicholas, who is remembered for helping others. Nikolaus and the Weihnachtsmann are different figures, and Christmas gift-giving customs vary by family and region.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Viele Kinder stellen ihre Stiefel am Abend des 5. Dezember vor die Tür und schauen am Morgen des 6. Dezember hinein.",
+        "en": "Many children leave their boots outside the door on the evening of 5 December and look inside on the morning of 6 December."
+      },
+      "guides": [
+        {
+          "title": "Nikolaustag in Germany: Boots, Gifts and Traditions",
+          "summary": "Understand the 6 December custom, its origins and how families and communities celebrate in different ways.",
+          "url": "/mygermanfreund/guides/nikolaustag-in-germany/"
+        }
+      ]
+    },
+    {
+      "title": "Barbaratag – Blühende Zweige im Winter",
+      "englishTitle": "St Barbara’s Day: Flowering Branches in Winter",
+      "englishContext": "4 December is St Barbara’s Day. An old custom is to cut a few branches from a fruit tree and place them in a vase of water at home. Cherry-tree branches are especially popular. In a warm home, the buds may open and flower by Christmas. According to tradition, the blossoms bring good luck for the coming year.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Zweige, die man am 4. Dezember für diesen Brauch in eine Vase stellt, nennt man Barbarazweige. Ob sie bis Weihnachten blühen, ist unterschiedlich.",
+        "en": "Branches placed in a vase on 4 December for this custom are called Barbarazweige. Whether they bloom by Christmas varies."
+      },
+      "guides": [
+        {
+          "title": "Advent in Germany: Wreaths, Calendars and Traditions",
+          "summary": "Explore general Advent customs and traditions in Germany.",
+          "url": "/mygermanfreund/guides/advent-traditions-in-germany/"
+        }
+      ]
+    },
+    {
+      "title": "Zeit für Rosenkohl",
+      "englishTitle": "Time for Brussels Sprouts",
+      "englishContext": "Brussels sprouts are a typical winter vegetable and are in season in December. The small green sprouts grow on a long stalk and have a slightly bitter taste. Before cooking, remove wilted or loose outer leaves and trim the end of the stalk. Brussels sprouts can be boiled, pan-fried or roasted in the oven. They go well with potatoes and other warm winter dishes.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Rosenkohl aus Deutschland ist ungefähr von Oktober bis März erhältlich.",
+        "en": "German-grown Brussels sprouts are generally available from around October to March."
+      },
+      "guides": []
+    },
+    {
+      "title": "Weihnachtsurlaub planen",
+      "englishTitle": "Planning Christmas Leave",
+      "englishContext": "At the beginning of December, many people plan for the holidays and the turn of the year. The 25th and 26th of December are public holidays throughout Germany. Christmas Eve and New Year’s Eve are not statutory public holidays. Depending on their working arrangements, people who want additional time off may need to request leave. In many teams, colleagues coordinate their plans so someone remains available.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Im Jahr 2026 fällt der 26. Dezember auf einen Samstag. Ob man am 24. oder 31. Dezember Urlaub braucht, hängt vom persönlichen Arbeitsplan und den Regeln am Arbeitsplatz ab.",
+        "en": "In 2026, 26 December falls on a Saturday. Whether you need leave on 24 or 31 December depends on your work schedule and workplace arrangements."
+      },
+      "guides": [
+        {
+          "title": "Writing an Out-of-Office Email in Germany",
+          "summary": "Learn what a clear professional absence message should include, with a German example and English translation.",
+          "url": "/mygermanfreund/guides/out-of-office-email-germany/"
+        }
+      ]
+    }
+  ]
+}
