@@ -1,0 +1,93 @@
+{
+  "id": "2026-W49",
+  "title": "German Buzz",
+  "weekNumber": 49,
+  "year": 2026,
+  "dateRange": "30. November – 6. Dezember 2026",
+  "tagline": "Prepare for real conversations this week.",
+  "weeklySummary": "Nikolaustag • Barbaratag – Blühende Zweige im Winter • Zeit für Rosenkohl • Weihnachtsurlaub planen",
+  "published": true,
+  "publishedAt": "2026-11-29T09:00:00+01:00",
+  "topics": [
+    {
+      "title": "Nikolaustag – Stiefel vor die Tür",
+      "whatsHappening": "Am Sonntag, dem 6. Dezember, ist Nikolaustag. Am Abend davor putzen viele Kinder ihre Stiefel und stellen sie vor die Tür. Am nächsten Morgen finden sie darin oft Schokolade, Nüsse, Mandarinen oder kleine Geschenke. Die Tradition geht auf den heiligen Nikolaus zurück, der für seine Hilfsbereitschaft bekannt war. Der Nikolaus ist eine andere Figur als der Weihnachtsmann. Wer zu Weihnachten Geschenke bringt, ist je nach Familie und Region unterschiedlich.",
+      "conversationStarters": [
+        "MGF: Habt ihr schon etwas für den Nikolaustag vorbereitet?",
+        "Du: Ja, die Kinder möchten am Samstag ihre Stiefel putzen.",
+        "MGF: Was kommt bei euch in die Stiefel?",
+        "Du: Ein paar Süßigkeiten, Mandarinen und eine kleine Überraschung.",
+        "MGF: Kanntest du diese Tradition schon vor deiner Zeit in Deutschland?",
+        "Du: Nein, ich habe sie erst hier kennengelernt."
+      ],
+      "possibleReplies": [
+        "der Nikolaustag — St Nicholas Day",
+        "der Stiefel — boot",
+        "die Hilfsbereitschaft — willingness to help others",
+        "die Süßigkeiten — sweets",
+        "eine Tradition kennenlernen — to discover a tradition"
+      ],
+      "germanContext": "Am Abend vor dem Nikolaustag stellen viele Kinder ihre geputzten Stiefel vor die Tür."
+    },
+    {
+      "title": "Barbaratag – Blühende Zweige im Winter",
+      "whatsHappening": "Am 4. Dezember ist Barbaratag. Zu diesem Tag gehört ein alter Brauch: Man schneidet einige Zweige von einem Obstbaum ab und stellt sie zu Hause in eine Vase mit Wasser. Besonders beliebt sind Zweige vom Kirschbaum. In der warmen Wohnung können sich die Knospen öffnen und bis Weihnachten blühen. Nach der Tradition sollen die Blüten Glück für das kommende Jahr bringen.",
+      "conversationStarters": [
+        "MGF: Hast du schon einmal von Barbarazweigen gehört?",
+        "Du: Nein, was ist das genau?",
+        "MGF: Am 4. Dezember stellt man Zweige von einem Obstbaum in eine Vase.",
+        "Du: Können die Zweige auch im Winter blühen?",
+        "MGF: Ja, in einer warmen Wohnung können sich die Knospen öffnen.",
+        "Du: Das ist ein schöner Brauch. Ich würde ihn gern ausprobieren."
+      ],
+      "possibleReplies": [
+        "der Brauch — custom or tradition",
+        "der Zweig — branch",
+        "die Knospe — bud",
+        "der Kirschbaum — cherry tree",
+        "blühen — to bloom"
+      ],
+      "germanContext": "Am Barbaratag stellt man traditionell Zweige in eine Vase und hofft auf Blüten zu Weihnachten."
+    },
+    {
+      "title": "Zeit für Rosenkohl",
+      "whatsHappening": "Rosenkohl ist ein typisches Wintergemüse und hat im Dezember Saison. Die kleinen grünen Röschen wachsen an einem langen Stängel und haben einen leicht bitteren Geschmack. Vor dem Kochen entfernt man welke oder lose äußere Blätter und schneidet das Ende des Strunks ab. Man kann Rosenkohl kochen, in der Pfanne anbraten oder im Ofen rösten. Er passt gut zu Kartoffeln und anderen warmen Wintergerichten.",
+      "conversationStarters": [
+        "MGF: Hast du schon einmal Rosenkohl zubereitet?",
+        "Du: Ja, aber ich finde ihn manchmal etwas bitter.",
+        "MGF: Hast du ihn schon einmal im Ofen geröstet?",
+        "Du: Nein, bisher habe ich ihn immer gekocht.",
+        "MGF: Mit etwas Olivenöl und Gewürzen schmeckt er besonders gut.",
+        "Du: Dann probiere ich das beim nächsten Mal aus."
+      ],
+      "possibleReplies": [
+        "der Rosenkohl — Brussels sprouts",
+        "das Röschen — small floret",
+        "bitter — bitter",
+        "der Strunk — stalk or stem",
+        "etwas rösten — to roast something"
+      ],
+      "germanContext": "Im Winter bereite ich Rosenkohl gern mit Kartoffeln und etwas Olivenöl zu."
+    },
+    {
+      "title": "Weihnachtsurlaub planen",
+      "whatsHappening": "Anfang Dezember steht die Planung für die Feiertage und den Jahreswechsel an. Der 25. und 26. Dezember sind in ganz Deutschland gesetzliche Feiertage. Heiligabend und Silvester sind dagegen keine gesetzlichen Feiertage. Wer zusätzliche freie Tage haben möchte, muss je nach Arbeitsregelung Urlaub beantragen. In vielen Teams sprechen sich die Kollegen ab, damit auch während der Feiertage jemand erreichbar ist.",
+      "conversationStarters": [
+        "MGF: Hast du deinen Weihnachtsurlaub schon beantragt?",
+        "Du: Noch nicht. Ich möchte zwischen Weihnachten und Neujahr freinehmen.",
+        "MGF: Hast du dich schon mit deinen Kollegen abgesprochen?",
+        "Du: Ja, wir haben unsere Urlaubstage gemeinsam geplant.",
+        "MGF: Besuchst du über die Feiertage deine Familie?",
+        "Du: Ja, und danach möchte ich mich ein paar Tage zu Hause erholen."
+      ],
+      "possibleReplies": [
+        "Urlaub beantragen — to request annual leave",
+        "der Jahreswechsel — turn of the year",
+        "freinehmen — to take time off",
+        "sich absprechen — to coordinate with each other",
+        "erreichbar sein — to be available or reachable"
+      ],
+      "germanContext": "Ich möchte zwischen Weihnachten und Neujahr ein paar Tage freinehmen."
+    }
+  ]
+}
