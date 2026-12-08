@@ -1,0 +1,61 @@
+{
+  "issueId": "2026-W50",
+  "topics": [
+    {
+      "title": "Fahrplanwechsel: Bus und Bahn prüfen",
+      "englishTitle": "Timetable Change: Check Your Bus and Train",
+      "englishContext": "The new annual railway timetable begins on Sunday, 13 December. Departure times, connections and stops may change. Some trains may run more often, while others may depart at different times. Regional buses and trams may also receive new timetables, but the dates differ by location. If you regularly use public transport, check your connections for the coming week.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Der neue Jahresfahrplan der Bahn gilt ab dem 13. Dezember 2026. Nicht jede Verbindung ändert sich.",
+        "en": "The new annual railway timetable takes effect on 13 December 2026. Not every connection will change."
+      },
+      "guides": [
+        {
+          "title": "Understanding Timetable Changes in Germany",
+          "summary": "Check your regular bus or train journey when timetables change, including departures, transfers and local updates.",
+          "url": "/mygermanfreund/guides/understanding-timetable-changes-in-germany/"
+        }
+      ]
+    },
+    {
+      "title": "Sternschnuppen im Dezember – die Geminiden",
+      "englishTitle": "December Shooting Stars: The Geminids",
+      "englishContext": "Many shooting stars can also be seen in December. They belong to a meteor shower called the Geminids. The night of 13–14 December is a particularly good time to look for them. A dark location and a clear sky are helpful. Because December nights can be very cold, warm clothing and a hot drink are practical.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Für die Beobachtung der Geminiden braucht man kein Teleskop. Ein dunkler Ort und ein klarer Himmel helfen.",
+        "en": "You do not need a telescope to observe the Geminids. A dark location and clear skies help."
+      },
+      "guides": []
+    },
+    {
+      "title": "Weihnachtsbaum kaufen und schmücken",
+      "englishTitle": "Buying and Decorating a Christmas Tree",
+      "englishContext": "In December, Christmas trees are sold at many outdoor stands, garden centres and some farms. The Nordmann fir is especially popular because its needles are soft and stay on the tree for a long time. At home, people place the tree in a stand and decorate it with lights, baubles and other decorations. Some families decorate their tree in early December, while others wait until Christmas Eve. Traditions differ from family to family.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Wann ein Weihnachtsbaum aufgestellt und geschmückt wird, ist von Familie zu Familie unterschiedlich. Manche Familien stellen keinen Baum auf.",
+        "en": "The timing of putting up and decorating a Christmas tree differs from family to family. Some families do not put up a tree."
+      },
+      "guides": []
+    },
+    {
+      "title": "Weihnachtspost rechtzeitig verschicken",
+      "englishTitle": "Sending Christmas Post on Time",
+      "englishContext": "During Advent, many people send Christmas cards, letters and gifts to friends and relatives. Postal and parcel services handle many shipments before Christmas. If you send a parcel abroad, check the recommended posting dates and any customs requirements as early as possible. The recipient’s address and sender’s details must be correct. The postage depends on factors such as the size, weight and destination of the item.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Für manche Sendungen ins Ausland können die empfohlenen Abgabetermine bereits vorbei sein. Prüfe deshalb die aktuellen Angaben für Zielland und Versandart beim jeweiligen Anbieter.",
+        "en": "Recommended posting dates for some international shipments may already have passed. Check the carrier’s current information for your destination and chosen service."
+      },
+      "guides": [
+        {
+          "title": "Sending Letters and Parcels from Germany",
+          "summary": "Prepare letters and parcels, check carrier services and find destination-specific customs information.",
+          "url": "/mygermanfreund/guides/sending-letters-and-parcels-from-germany/"
+        }
+      ]
+    }
+  ]
+}
