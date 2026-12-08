@@ -1,0 +1,93 @@
+{
+  "id": "2026-W50",
+  "title": "German Buzz",
+  "weekNumber": 50,
+  "year": 2026,
+  "dateRange": "7. Dezember – 13. Dezember 2026",
+  "tagline": "Prepare for real conversations this week.",
+  "weeklySummary": "Fahrplanwechsel: Bus und Bahn prüfen • Sternschnuppen im Dezember – die Geminiden • Weihnachtsbaum kaufen und schmücken • Weihnachtspost rechtzeitig verschicken",
+  "published": true,
+  "publishedAt": "2026-12-06T09:00:00+01:00",
+  "topics": [
+    {
+      "title": "Fahrplanwechsel: Bus und Bahn prüfen",
+      "whatsHappening": "Am Sonntag, dem 13. Dezember, beginnt der neue Jahresfahrplan der Bahn. Dadurch können sich Abfahrtszeiten, Verbindungen und Haltestellen ändern. Manche Züge fahren häufiger, andere zu neuen Uhrzeiten. Auch regionale Busse und Straßenbahnen können neue Fahrpläne bekommen, aber die Termine sind nicht überall gleich. Wer regelmäßig mit öffentlichen Verkehrsmitteln unterwegs ist, sollte seine Verbindungen für die kommende Woche prüfen.",
+      "conversationStarters": [
+        "MGF: Hast du schon den neuen Fahrplan für nächste Woche geprüft?",
+        "Du: Noch nicht. Ändert sich meine Verbindung zur Arbeit?",
+        "MGF: Das kann sein. Schau am besten in die Fahrplan-App.",
+        "Du: Oh, mein Zug fährt jetzt fünf Minuten früher.",
+        "MGF: Musst du weiterhin am Hauptbahnhof umsteigen?",
+        "Du: Ja, aber ich habe jetzt etwas mehr Zeit zum Umsteigen."
+      ],
+      "possibleReplies": [
+        "der Fahrplanwechsel — timetable change",
+        "die Abfahrtszeit — departure time",
+        "die Verbindung — transport connection",
+        "umsteigen — to change trains or buses",
+        "gültig — valid"
+      ],
+      "germanContext": "Nach dem Fahrplanwechsel prüfe ich meine täglichen Verbindungen zur Arbeit."
+    },
+    {
+      "title": "Sternschnuppen im Dezember – die Geminiden",
+      "whatsHappening": "Auch im Dezember kann man viele Sternschnuppen am Himmel sehen. Sie gehören zu einem Meteorstrom, den man Geminiden nennt. Besonders in der Nacht vom 13. auf den 14. Dezember kann man viele Sternschnuppen beobachten. Dafür braucht man einen möglichst dunklen Ort und einen klaren Himmel. Da es im Dezember nachts sehr kalt sein kann, sind warme Kleidung und ein heißes Getränk praktisch.",
+      "conversationStarters": [
+        "MGF: Wusstest du, dass man auch im Dezember viele Sternschnuppen sehen kann?",
+        "Du: Nein, ich kenne bisher nur die Perseiden im August.",
+        "MGF: Im Dezember heißen sie Geminiden.",
+        "Du: Wann kann man sie am besten beobachten?",
+        "MGF: Besonders am Sonntagabend und in der Nacht zum Montag, wenn der Himmel klar ist.",
+        "Du: Dann schaue ich am Sonntag auf die Wettervorhersage."
+      ],
+      "possibleReplies": [
+        "der Meteorstrom — meteor shower",
+        "die Sternschnuppe — shooting star",
+        "der Nachthimmel — night sky",
+        "der klare Himmel — clear sky",
+        "etwas beobachten — to observe something"
+      ],
+      "germanContext": "Bei klarem Himmel möchte ich am Sonntagabend die Geminiden beobachten."
+    },
+    {
+      "title": "Weihnachtsbaum kaufen und schmücken",
+      "whatsHappening": "Im Dezember kann man Weihnachtsbäume an vielen Verkaufsständen, in Gartencentern oder direkt bei einigen Bauern kaufen. Besonders beliebt ist die Nordmanntanne, weil ihre Nadeln weich sind und lange am Baum bleiben. Zu Hause stellt man den Baum in einen Weihnachtsbaumständer und schmückt ihn mit Lichterketten, Kugeln und anderem Schmuck. Manche Familien schmücken ihren Baum schon Anfang Dezember, andere erst an Heiligabend. Die Tradition ist von Familie zu Familie unterschiedlich.",
+      "conversationStarters": [
+        "MGF: Hast du schon einen Weihnachtsbaum gekauft?",
+        "Du: Noch nicht. Wir möchten am Wochenende einen aussuchen.",
+        "MGF: Möchtest du einen echten oder einen künstlichen Baum?",
+        "Du: Dieses Jahr möchten wir eine echte Nordmanntanne kaufen.",
+        "MGF: Wann schmückt ihr euren Weihnachtsbaum?",
+        "Du: Wahrscheinlich nächste Woche mit Lichterketten und bunten Kugeln."
+      ],
+      "possibleReplies": [
+        "die Nordmanntanne — Nordmann fir",
+        "die Nadel — needle of a conifer",
+        "der Weihnachtsbaumständer — Christmas tree stand",
+        "die Lichterkette — string lights",
+        "einen Baum schmücken — to decorate a tree"
+      ],
+      "germanContext": "Dieses Jahr schmücken wir unseren Weihnachtsbaum mit Lichterketten und bunten Kugeln."
+    },
+    {
+      "title": "Weihnachtspost rechtzeitig verschicken",
+      "whatsHappening": "In der Adventszeit verschicken viele Menschen Weihnachtskarten, Briefe und Geschenke an Freunde und Verwandte. Vor Weihnachten bearbeiten Post- und Paketdienste besonders viele Sendungen. Wer ein Paket ins Ausland schickt, sollte sich frühzeitig über die Versandfristen und möglichen Zollformalitäten informieren. Auf Briefen und Paketen müssen die Adresse des Empfängers und die Angaben zum Absender korrekt sein. Die passende Frankierung richtet sich unter anderem nach Größe, Gewicht und Zielland der Sendung.",
+      "conversationStarters": [
+        "MGF: Hast du deine Weihnachtsgeschenke schon verschickt?",
+        "Du: Noch nicht. Ich möchte ein Paket an meine Familie im Ausland schicken.",
+        "MGF: Hast du schon die Versandfrist geprüft?",
+        "Du: Ja, ich möchte das Paket möglichst früh abschicken.",
+        "MGF: Weißt du, ob du eine Zollinhaltserklärung brauchst?",
+        "Du: Das muss ich noch beim Paketdienst prüfen."
+      ],
+      "possibleReplies": [
+        "die Versandfrist — shipping deadline",
+        "der Empfänger — recipient",
+        "der Absender — sender",
+        "etwas frankieren — to pay or apply postage",
+        "die Zollinhaltserklärung — customs declaration"
+      ],
+      "germanContext": "Ich möchte meine Weihnachtspost rechtzeitig verschicken, damit sie vor den Feiertagen ankommt."
+    }
+  ]
+}
