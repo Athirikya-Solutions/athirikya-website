@@ -151,5 +151,23 @@
     "url": "/mygermanfreund/guides/nikolaustag-in-germany/",
     "sourceIssueId": "2026-W49",
     "sourceTopic": "Nikolaustag – Stiefel vor die Tür"
+  },
+  {
+    "id": "understanding-timetable-changes-in-germany",
+    "lifeArea": "transport",
+    "title": "Understanding Timetable Changes in Germany",
+    "summary": "Check your regular bus or train journey when timetables change, including departures, transfers and local updates.",
+    "url": "/mygermanfreund/guides/understanding-timetable-changes-in-germany/",
+    "sourceIssueId": "2026-W50",
+    "sourceTopic": "Fahrplanwechsel: Bus und Bahn prüfen"
+  },
+  {
+    "id": "sending-letters-and-parcels-from-germany",
+    "lifeArea": "home",
+    "title": "Sending Letters and Parcels from Germany",
+    "summary": "Prepare letters and parcels, check carrier services and find destination-specific customs information.",
+    "url": "/mygermanfreund/guides/sending-letters-and-parcels-from-germany/",
+    "sourceIssueId": "2026-W50",
+    "sourceTopic": "Weihnachtspost rechtzeitig verschicken"
   }
 ]
