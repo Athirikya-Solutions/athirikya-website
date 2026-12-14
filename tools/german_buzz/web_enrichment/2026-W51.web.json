@@ -1,0 +1,59 @@
+{
+  "issueId": "2026-W51",
+  "topics": [
+    {
+      "title": "Weihnachtsfeier mit Kollegen",
+      "englishTitle": "A Christmas Celebration with Colleagues",
+      "englishContext": "Some companies organise a Christmas celebration for their employees in December. It may take place at the office, in a restaurant or at another meeting place. There is often a shared meal, and sometimes there are small games or gifts. A Christmas celebration can offer an opportunity to get to know colleagues outside everyday work. Participation is often voluntary.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Nicht jedes Unternehmen organisiert eine Weihnachtsfeier. Ort, Programm und Teilnahmebedingungen können unterschiedlich sein.",
+        "en": "Not every company organises a Christmas celebration. The location, programme and participation arrangements can vary."
+      },
+      "guides": []
+    },
+    {
+      "title": "Weihnachtsgeschenke kaufen – Umtausch beachten",
+      "englishTitle": "Buying Christmas Gifts: Check the Exchange Policy",
+      "englishContext": "When buying Christmas gifts, it is useful to ask about the exchange conditions. If an item bought in a shop has no defects, the seller generally does not have to exchange it. Many shops nevertheless offer exchanges voluntarily. Consumers have statutory rights when goods are defective. Many online purchases also have a right of withdrawal, although exceptions apply.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Ein freiwilliger Umtausch für mangelfreie Ware ist nicht dasselbe wie die gesetzlichen Rechte bei einem Mangel.",
+        "en": "A voluntary exchange for fault-free goods is different from the statutory rights that may apply when goods are defective."
+      },
+      "guides": [
+        {
+          "title": "Buying and Returning Gifts in Germany",
+          "summary": "Understand voluntary exchanges, faulty goods and online withdrawal before buying a gift.",
+          "url": "/mygermanfreund/guides/buying-and-returning-gifts-in-germany/"
+        }
+      ]
+    },
+    {
+      "title": "Feldsalat hat Saison",
+      "englishTitle": "Lamb’s Lettuce Is in Season",
+      "englishContext": "Lamb’s lettuce is a popular salad green during the colder months. Its small green leaves have a slightly nutty taste. Sand and soil can remain between the leaves, so it should be washed thoroughly. A simple dressing made with vinegar, oil, salt and pepper goes well with it. Lamb’s lettuce can also be served with walnuts, pieces of apple or potatoes, and makes a good side dish with warm meals.",
+      "interestingFacts": {
+        "enabled": false
+      },
+      "guides": []
+    },
+    {
+      "title": "Die Weihnachtsferien stehen vor der Tür",
+      "englishTitle": "The Christmas School Holidays Are Approaching",
+      "englishContext": "The Christmas school holidays will soon begin in many schools. The exact dates differ between Germany’s federal states. Before the holidays, some schools organise small Christmas celebrations or shared activities. During the holidays, some families visit relatives, take trips or spend time at home. People planning a journey can check transport and accommodation options in advance.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Die Termine der Weihnachtsferien sind je nach Bundesland unterschiedlich. In Hessen beginnen sie 2026 am 23. Dezember.",
+        "en": "Christmas school holiday dates vary by federal state. In Hesse, they begin on 23 December in 2026."
+      },
+      "guides": [
+        {
+          "title": "School Holidays in Germany: A Practical Guide for Families",
+          "summary": "Find the right holiday dates for your federal state, plan childcare and travel, and understand why school attendance rules matter.",
+          "url": "/mygermanfreund/guides/school-holidays-in-germany/"
+        }
+      ]
+    }
+  ]
+}
