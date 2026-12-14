@@ -1,0 +1,93 @@
+{
+"id": "2026-W51",
+"title": "German Buzz",
+"weekNumber": 51,
+"year": 2026,
+"dateRange": "14. Dezember – 20. Dezember 2026",
+"tagline": "Prepare for real conversations this week.",
+"weeklySummary": "Weihnachtsfeier mit Kollegen • Weihnachtsgeschenke kaufen – Umtausch beachten • Feldsalat hat Saison • Die Weihnachtsferien stehen vor der Tür",
+"published": true,
+"publishedAt": "2026-12-13T09:00:00+01:00",
+"topics": [
+{
+"title": "Weihnachtsfeier mit Kollegen",
+"whatsHappening": "Viele Unternehmen organisieren im Dezember eine Weihnachtsfeier für ihre Mitarbeiter. Die Feier findet zum Beispiel im Büro, in einem Restaurant oder an einem anderen gemeinsamen Treffpunkt statt. Oft gibt es ein gemeinsames Essen und manchmal auch kleine Spiele oder Geschenke. Die Weihnachtsfeier bietet die Möglichkeit, Kollegen außerhalb des Arbeitsalltags besser kennenzulernen. Die Teilnahme ist in der Regel freiwillig.",
+"conversationStarters": [
+"MGF: Habt ihr dieses Jahr eine Weihnachtsfeier in der Firma?",
+"Du: Ja, am Freitag gehen wir gemeinsam essen.",
+"MGF: Hast du die Einladung schon bekommen?",
+"Du: Ja, ich habe auch schon zugesagt.",
+"MGF: Gibt es ein besonderes Programm?",
+"Du: Nicht viel, wir möchten einfach einen gemütlichen Abend zusammen verbringen."
+],
+"possibleReplies": [
+"die Weihnachtsfeier — Christmas party",
+"die Einladung — invitation",
+"zusagen — to accept an invitation",
+"die Teilnahme — participation",
+"gemütlich — cozy or pleasant"
+],
+"germanContext": "Ich freue mich darauf, bei der Weihnachtsfeier einen gemütlichen Abend mit meinen Kollegen zu verbringen."
+},
+{
+"title": "Weihnachtsgeschenke kaufen – Umtausch beachten",
+"whatsHappening": "Beim Kauf von Weihnachtsgeschenken lohnt es sich, nach den Umtauschbedingungen zu fragen. Wenn ein Artikel aus dem Geschäft keine Mängel hat, muss der Händler ihn normalerweise nicht umtauschen. Viele Geschäfte bieten einen Umtausch aber freiwillig an. Bei fehlerhafter Ware hat man gesetzliche Rechte. Bei vielen Online-Käufen gibt es ein Widerrufsrecht, allerdings mit Ausnahmen.",
+"conversationStarters": [
+"MGF: Hast du schon alle Weihnachtsgeschenke gekauft?",
+"Du: Fast, aber ich bin mir bei einer Kleidergröße nicht sicher.",
+"MGF: Hast du im Geschäft nach dem Umtausch gefragt?",
+"Du: Ja, ich kann den Artikel bis Anfang Januar umtauschen.",
+"MGF: Dann solltest du den Kassenbon gut aufbewahren.",
+"Du: Genau, den lege ich zum Geschenk."
+],
+"possibleReplies": [
+"der Umtausch — exchange",
+"der Kassenbon — receipt",
+"der Mangel — defect",
+"freiwillig — voluntarily",
+"das Widerrufsrecht — right of withdrawal"
+],
+"germanContext": "Beim Kauf eines Geschenks frage ich nach den Umtauschbedingungen und bewahre den Kassenbon auf."
+},
+{
+"title": "Feldsalat hat Saison",
+"whatsHappening": "Feldsalat ist ein beliebter Salat in der kalten Jahreszeit. Seine kleinen grünen Blätter haben einen leicht nussigen Geschmack. Da sich zwischen den Blättern oft Sand und Erde befinden, sollte man den Salat gründlich waschen. Eine einfache Salatsoße aus Essig, Öl, Salz und Pfeffer passt gut dazu. Feldsalat schmeckt auch mit Walnüssen, Apfelstücken oder Kartoffeln und eignet sich als Beilage zu warmen Gerichten.",
+"conversationStarters": [
+"MGF: Hast du schon einmal Feldsalat probiert?",
+"Du: Ja, ich mag seinen leicht nussigen Geschmack.",
+"MGF: Wie bereitest du ihn normalerweise zu?",
+"Du: Ich wasche ihn gründlich und mache eine einfache Salatsoße.",
+"MGF: Gibst du auch Walnüsse oder Äpfel dazu?",
+"Du: Ja, besonders mit Apfelstücken schmeckt er mir sehr gut."
+],
+"possibleReplies": [
+"der Feldsalat — lamb's lettuce",
+"nussig — nutty",
+"gründlich waschen — to wash thoroughly",
+"die Salatsoße — salad dressing",
+"die Beilage — side dish"
+],
+"germanContext": "Im Winter esse ich gern frischen Feldsalat mit Walnüssen und Apfelstücken."
+},
+{
+"title": "Die Weihnachtsferien stehen vor der Tür",
+"whatsHappening": "In vielen Schulen beginnt bald die Zeit der Weihnachtsferien. Die genauen Ferientermine sind je nach Bundesland unterschiedlich. Vor den Ferien finden in manchen Schulen kleine Weihnachtsfeiern oder gemeinsame Aktivitäten statt. Während der Ferien besuchen viele Familien ihre Verwandten, machen Ausflüge oder verbringen Zeit zu Hause. Wer eine Reise plant, sollte frühzeitig nach passenden Verbindungen und Unterkünften suchen.",
+"conversationStarters": [
+"MGF: Wann beginnen bei euch die Weihnachtsferien?",
+"Du: Unsere Kinder haben ab nächster Woche frei.",
+"MGF: Gibt es vorher noch eine Weihnachtsfeier in der Schule?",
+"Du: Ja, die Klasse feiert am letzten Schultag vor den Ferien.",
+"MGF: Habt ihr schon Pläne für die Ferien?",
+"Du: Wir möchten unsere Verwandten besuchen und ein paar Tage zu Hause verbringen."
+],
+"possibleReplies": [
+"die Weihnachtsferien — Christmas school holidays",
+"der Ferienbeginn — start of the school holidays",
+"der letzte Schultag — last day of school",
+"die Verwandten — relatives",
+"frühzeitig — well in advance"
+],
+"germanContext": "Vor den Weihnachtsferien prüfe ich die Ferientermine und plane unsere Familienaktivitäten."
+}
+]
+}

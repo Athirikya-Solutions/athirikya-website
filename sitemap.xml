@@ -82,4 +82,9 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://athirikya.com/mygermanfreund/guides/buying-and-returning-gifts-in-germany/</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://athirikya.com/mygermanfreund/german-buzz/kw-51/</loc>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
