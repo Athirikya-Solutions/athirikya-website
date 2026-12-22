@@ -1,0 +1,93 @@
+{
+  "id": "2026-W52",
+  "title": "German Buzz",
+  "weekNumber": 52,
+  "year": 2026,
+  "dateRange": "21. Dezember – 27. Dezember 2026",
+  "tagline": "Prepare for real conversations this week.",
+  "weeklySummary": "Heiligabend in Deutschland • Weihnachtsfeiertage und Öffnungszeiten • Kartoffelsalat an Heiligabend • Zwischen den Jahren",
+  "published": true,
+  "publishedAt": "2026-12-20T09:00:00+01:00",
+  "topics": [
+    {
+      "title": "Heiligabend in Deutschland",
+      "whatsHappening": "Am Donnerstag, dem 24. Dezember, ist Heiligabend. Viele Familien verbringen diesen Abend gemeinsam zu Hause und essen zusammen. Die Übergabe der Weihnachtsgeschenke nennt man Bescherung. Je nach Familie und Region bringt traditionell das Christkind oder der Weihnachtsmann die Geschenke. Manche Familien besuchen auch einen Gottesdienst, singen Weihnachtslieder oder verbringen einen ruhigen Abend miteinander.",
+      "conversationStarters": [
+        "MGF: Wie verbringt ihr dieses Jahr Heiligabend?",
+        "Du: Wir feiern gemeinsam mit unserer Familie.",
+        "MGF: Wann findet bei euch die Bescherung statt?",
+        "Du: Meistens nach dem Abendessen.",
+        "MGF: Geht ihr auch in die Kirche?",
+        "Du: Vielleicht, danach möchten wir einen gemütlichen Abend zu Hause verbringen."
+      ],
+      "possibleReplies": [
+        "der Heiligabend — Christmas Eve",
+        "die Bescherung — Christmas gift-giving",
+        "das Christkind — Christ Child, a traditional Christmas gift-bringer",
+        "der Gottesdienst — church service",
+        "Zeit miteinander verbringen — to spend time together"
+      ],
+      "germanContext": "An Heiligabend feiern wir gemeinsam mit unserer Familie und freuen uns auf die Bescherung."
+    },
+    {
+      "title": "Weihnachtsfeiertage und Öffnungszeiten",
+      "whatsHappening": "Der 25. und 26. Dezember sind in ganz Deutschland gesetzliche Feiertage. In diesem Jahr fallen sie auf einen Freitag und einen Samstag. Heiligabend ist kein gesetzlicher Feiertag, aber viele Geschäfte schließen bereits spätestens um 14 Uhr. Da auf die beiden Feiertage direkt ein Sonntag folgt, bleiben die meisten Supermärkte drei Tage hintereinander geschlossen. Deshalb ist es sinnvoll, notwendige Einkäufe rechtzeitig zu erledigen und die Öffnungszeiten vorher zu prüfen.",
+      "conversationStarters": [
+        "MGF: Hast du schon alle Einkäufe für Weihnachten erledigt?",
+        "Du: Noch nicht, mir fehlen einige Lebensmittel.",
+        "MGF: Denk daran, dass die Geschäfte an Heiligabend früher schließen.",
+        "Du: Stimmt, danach kommen zwei Feiertage und ein Sonntag.",
+        "MGF: Hast du genug Vorräte für die drei Tage?",
+        "Du: Ja, ich kaufe morgen noch frisches Obst, Gemüse und Brot."
+      ],
+      "possibleReplies": [
+        "der gesetzliche Feiertag — public holiday",
+        "die Öffnungszeiten — opening hours",
+        "hintereinander — consecutively or in a row",
+        "der Vorrat — supply or stock",
+        "Einkäufe erledigen — to get the shopping done"
+      ],
+      "germanContext": "Vor den Weihnachtsfeiertagen erledige ich meine Einkäufe rechtzeitig und prüfe die Öffnungszeiten."
+    },
+    {
+      "title": "Kartoffelsalat an Heiligabend",
+      "whatsHappening": "Kartoffelsalat mit Würstchen ist in vielen deutschen Familien ein traditionelles Essen an Heiligabend. Das Gericht ist einfach und lässt sich gut vorbereiten. In Süddeutschland macht man Kartoffelsalat häufig mit Brühe, Essig und Öl, während in anderen Regionen auch Mayonnaise beliebt ist. Wer kein Fleisch isst, kann Gemüsebrühe und vegetarische Würstchen verwenden. Andere Familien bevorzugen an Heiligabend aufwendigere Gerichte oder haben ihre eigenen Esstraditionen.",
+      "conversationStarters": [
+        "MGF: Was gibt es bei euch an Heiligabend zu essen?",
+        "Du: Dieses Jahr möchten wir Kartoffelsalat machen.",
+        "MGF: Bereitest du ihn mit Mayonnaise oder mit Essig und Öl zu?",
+        "Du: Ich mag ihn lieber mit Gemüsebrühe, Essig und Öl.",
+        "MGF: Gibt es dazu auch Würstchen?",
+        "Du: Ja, aber wir nehmen die vegetarische Variante."
+      ],
+      "possibleReplies": [
+        "der Kartoffelsalat — potato salad",
+        "das Würstchen — sausage",
+        "die Gemüsebrühe — vegetable stock",
+        "etwas zubereiten — to prepare something",
+        "die Variante — variation or alternative"
+      ],
+      "germanContext": "An Heiligabend möchten wir Kartoffelsalat mit vegetarischen Würstchen zubereiten."
+    },
+    {
+      "title": "Zwischen den Jahren",
+      "whatsHappening": "Die Zeit zwischen Weihnachten und Neujahr nennt man in Deutschland oft „zwischen den Jahren“. Manche Unternehmen machen in dieser Zeit Betriebsferien oder arbeiten mit weniger Mitarbeitern. Auch einige Arztpraxen und andere Einrichtungen haben geänderte Öffnungszeiten. Viele Menschen nutzen die freien Tage, um sich zu erholen, Verwandte zu besuchen oder auf das vergangene Jahr zurückzublicken. Es ist eine Gelegenheit, eine Pause vom Alltag zu machen, bevor das neue Jahr beginnt.",
+      "conversationStarters": [
+        "MGF: Musst du zwischen den Jahren arbeiten?",
+        "Du: Nein, unsere Firma macht Betriebsferien.",
+        "MGF: Hast du für die freien Tage etwas geplant?",
+        "Du: Ich möchte mich erholen und etwas Zeit mit meiner Familie verbringen.",
+        "MGF: Denkst du auch manchmal über das vergangene Jahr nach?",
+        "Du: Ja, ich schaue gern zurück und überlege, was ich im neuen Jahr machen möchte."
+      ],
+      "possibleReplies": [
+        "zwischen den Jahren — the period between Christmas and New Year",
+        "die Betriebsferien — company-wide holiday closure",
+        "das vergangene Jahr — the past year",
+        "sich erholen — to rest or recover",
+        "zurückblicken — to look back"
+      ],
+      "germanContext": "Zwischen den Jahren nehme ich mir Zeit, um mich zu erholen und auf das vergangene Jahr zurückzublicken."
+    }
+  ]
+}

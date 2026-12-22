@@ -1,0 +1,61 @@
+{
+  "issueId": "2026-W52",
+  "topics": [
+    {
+      "title": "Heiligabend in Deutschland",
+      "englishTitle": "Christmas Eve in Germany",
+      "englishContext": "Christmas Eve falls on 24 December. Many families share a meal and exchange presents in the evening, a custom called Bescherung. Depending on the family or region, the Christkind or Weihnachtsmann traditionally brings the gifts. People celebrate in different ways, and some do not celebrate Christmas.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Die Übergabe der Weihnachtsgeschenke nennt man Bescherung.",
+        "en": "The giving and opening of Christmas presents is called Bescherung."
+      },
+      "guides": [
+        {
+          "title": "Christmas in Germany: Christmas Eve, Public Holidays and Everyday Planning",
+          "summary": "Learn about Christmas Eve traditions, holiday closures and practical planning around Christmas in Germany.",
+          "url": "/mygermanfreund/guides/christmas-in-germany/"
+        }
+      ]
+    },
+    {
+      "title": "Weihnachtsfeiertage und Öffnungszeiten",
+      "englishTitle": "Christmas Public Holidays and Opening Hours",
+      "englishContext": "25 and 26 December are public holidays throughout Germany. In 2026 they fall on Friday and Saturday, followed by Sunday, when most supermarkets are also closed. Christmas Eve is not a public holiday, but shops often close early. Check your local store’s actual opening hours and plan essential shopping ahead.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "2026 folgt auf die beiden Weihnachtsfeiertage direkt ein Sonntag.",
+        "en": "In 2026, the two Christmas public holidays are immediately followed by a Sunday."
+      },
+      "guides": [
+        {
+          "title": "Christmas in Germany: Christmas Eve, Public Holidays and Everyday Planning",
+          "summary": "Understand the Christmas public holidays and plan shopping, travel and services around holiday opening hours.",
+          "url": "/mygermanfreund/guides/christmas-in-germany/"
+        }
+      ]
+    },
+    {
+      "title": "Kartoffelsalat an Heiligabend",
+      "englishTitle": "Potato Salad on Christmas Eve",
+      "englishContext": "Potato salad with sausages is a traditional Christmas Eve meal in many German families. Recipes vary: some use stock, vinegar and oil, while others use mayonnaise. Vegetable stock and vegetarian sausages are alternatives. Christmas meals differ from family to family.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "Kartoffelsalat wird je nach Rezept zum Beispiel mit Brühe, Essig und Öl oder mit Mayonnaise zubereitet.",
+        "en": "Depending on the recipe, potato salad may be prepared with stock, vinegar and oil or with mayonnaise."
+      },
+      "guides": []
+    },
+    {
+      "title": "Zwischen den Jahren",
+      "englishTitle": "Between Christmas and New Year",
+      "englishContext": "The period between Christmas and New Year is often called zwischen den Jahren. Some businesses have a company-wide closure or reduced staffing, and some medical practices and other services change their opening hours. Check in advance if you need an appointment or service.",
+      "interestingFacts": {
+        "enabled": true,
+        "de": "„Zwischen den Jahren“ bezeichnet oft die Zeit zwischen Weihnachten und Neujahr.",
+        "en": "Zwischen den Jahren commonly refers to the period between Christmas and New Year."
+      },
+      "guides": []
+    }
+  ]
+}
